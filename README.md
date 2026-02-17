@@ -22,7 +22,7 @@ is the codex prompt.
     portfolio, minimalist design, with sections for "About Me", "Projects",
     "Artwork" and "Contact".
 ```
-In a separate command line window, within the codex-website directory, I ran:
+In a separate command line window, within the codex-website directory, I ran (you can use npm too):
 
 ```
 pnpm i
@@ -45,7 +45,13 @@ Let's change the background color.
 > make background a purple to red diagonal gradient
 ```
 
+Change background of Projects.
+
+```
+> change the background color of projects to blue.
+
 Need to make the text white.
+
 ```
 change the text color to white
 ```
@@ -62,3 +68,7 @@ Add a picture.
 Add picture below the Contact line from the file ../1.jpeg
   and center it
 ```
+
+Simple but huge as far as understanding the capability. Future is looking pretty good!
+
+Here is the [web page](https://codex-website-chi.vercel.app/)
