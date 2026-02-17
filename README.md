@@ -49,11 +49,12 @@ Change background of Projects.
 
 ```
 > change the background color of projects to blue.
+```
 
 Need to make the text white.
 
 ```
-change the text color to white
+> change the text color to white
 ```
 
 Add a row of images.
@@ -65,7 +66,7 @@ Add a row of images.
 Add a picture.
 
 ```
-Add picture below the Contact line from the file ../1.jpeg
+> Add picture below the Contact line from the file ../1.jpeg
   and center it
 ```
 
